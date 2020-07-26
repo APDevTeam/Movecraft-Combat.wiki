@@ -1,1 +1,70 @@
-big ole todo
+Below is the default config with the descriptions for each value.
+
+```yaml
+Debug: false
+
+# AA Directors
+AADirectorDistance: 50 # Max range at which fireballs will be redirected
+AADirectorRange: 120 # Max range at which it will direct to a block vs in the general direction
+AADirectorsAllowed: # List of string names to craft types that are allowed to use AA Directors
+  - "Airship"
+  - "SubAirship"
+
+# Cannon Directors
+CannonDirectorDistance: 100 # Max range at which TNT will be redirected
+CannonDirectorRange: 120 # Max range at which it will direct to a block vs in the general direction
+CannonDirectorsAllowed: # List of string names to craft types that are allowed to use Cannon Directors
+  - "Airship"
+  - "SubAirship"
+
+# Directors
+TransparentBlocks:
+  - AIR
+  - GLASS
+  - THIN_GLASS
+  - STAINED_GLASS
+  - STAINED_GLASS_PANE
+  - IRON_FENCE
+  - REDSTONE_WIRE
+  - IRON_TRAPDOOR
+  - TRAP_DOOR
+  - NETHER_BRICK_STAIRS
+  - LEVER
+  - STONE_BUTTON
+  - WOOD_BUTTON
+  - STEP
+  - SMOOTH_STAIRS
+  - SIGN
+  - SIGN_POST
+  - WALL_SIGN
+
+# Contact Explosives
+EnableContactExplosives: true # Enable TNT contact explosives
+
+# Durability Override
+DurabilityOverride: # List of block IDs: ignore percent
+  121: 70
+  206: 70
+
+# Fireball Lifespan
+FireballLifespan: 6 # Lifespan of fireballs in seconds
+
+# TNT Tracers
+TracerRateTicks: 5.0 # Rate at which tracers are spawned on the path of flying TNT
+TracerMinDistance: 60 # Minimum distance at which glowstone tracers are spawned on explosion
+
+# Damage Tracking
+EnableFireballTracking: false # Enable tracking and recording of fireball
+EnableTNTTracking: true # Enable tracking and recording of TNT damage
+EnableTorpedoTracking: false # Enable tracking and recording of Torpedo damage
+DamageTimeout: 300 # Timeout for damages in seconds
+
+# Combat Release Tracking
+EnableCombatReleaseTracking: false # Enable tracking of combat releasing
+EnableCombatReleaseKick: true # Enable combat release kick, overriden to true if CombatReleaseBanLength isn't 0
+CombatReleaseBanLength: 60 # Length of combat release ban in seconds, set to 0 to disable
+CombatReleaseScuttle: true # Enable scuttling of crafts when combat released
+
+# Localisation
+Locale: "en"
+```
