@@ -1,1 +1,1 @@
-The default config has helpful comments on what each configuration does, [here](https://github.com/TylerS1066/Movecraft-Combat/blob/dev/src/main/resources/config.yml) is the latest version of the default config.
+The default config has helpful comments on what each configuration does, [here](https://github.com/TylerS1066/Movecraft-Combat/blob/main/src/main/resources/config.yml) is the latest version of the default config.
