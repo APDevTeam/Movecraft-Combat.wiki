@@ -1,3 +1,8 @@
+# NOTE!
+This information is outdated as of PR #113 (2.0.0 Beta 3).
+
+***
+
 Due to the fact that the Spigot API has no built in event or method to track when TNT is spawned, this plugin cancels the dispense event and substitutes its own.  TNT tracking does not work if the TNT was not dispensed by a dispenser.
 
 This *could* have unintended effects on cannon behavior, but in our testing (on 1.10.2) it has not changed anything from vanilla 1.10.2.  The plugin comes with this feature DISABLED.
